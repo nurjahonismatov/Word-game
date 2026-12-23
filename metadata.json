@@ -1,0 +1,6 @@
+{
+  "name": "WORD MASTER",
+  "description": "A premium trilingual word connect and crossword puzzle game in Uzbek, English, and Russian with 1000+ validated levels.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
